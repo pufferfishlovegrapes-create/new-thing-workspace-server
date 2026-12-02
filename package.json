@@ -1,0 +1,17 @@
+{
+  "name": "new-thing-workspace-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A self-hosted Wisp v2 WebSocket proxy for unkernel.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@mercuryworkshop/wisp-js": "0.5.4"
+  }
+}
