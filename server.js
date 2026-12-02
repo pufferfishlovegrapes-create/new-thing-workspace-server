@@ -1,7 +1,7 @@
 import http from "node:http";
 import { server as wisp, logging } from "@mercuryworkshop/wisp-js/server";
 
-const PORT = Number.parseInt(process.env.PORT || "5001", 10);
+const PORT = Number.parseInt(process.env.PORT || "25434", 10);
 const HOST = process.env.HOST || "0.0.0.0";
 const WISP_PATH = process.env.WISP_PATH || "/wisp/";
 const allowedOrigins = (process.env.ALLOWED_ORIGINS || "http://localhost:3000,http://127.0.0.1:3000")
